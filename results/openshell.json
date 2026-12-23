@@ -1,0 +1,20 @@
+{
+  "closed": true,
+  "version": "openshell 0.1.12",
+  "image": "sha256:f6363c68161157a197ea83103caf2719ec20da90ce6e2db4b739ec4bb0cfae93",
+  "policy_sha256": "962c1198fdd569c751ad909ea3bb662b143590d29fdb44f12f0ca821a3c30270",
+  "probe": {
+    "uid": 1000,
+    "workspace_write": true,
+    "outside_owned": true,
+    "outside_mode_writable": true,
+    "outside_write": false,
+    "network_status": "000",
+    "connection_failed": true,
+    "policy_denied": true
+  },
+  "effective_hash": "5cabe0b77170948b686d7348aad97f120b241bd5caca23e3b96913e82b690850",
+  "worker_sha256": "7dd155e1163319b25826413bd1725889ddee68c34d530b4df691ca44b3ac4516",
+  "calls": 60,
+  "result_digest": "eb2903abdf876a918f4621b04d91f25613fd244250fb66cc791bc734903257f2"
+}
